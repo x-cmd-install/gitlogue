@@ -37,22 +37,22 @@ Total: **14,403** lines of code across **83** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,301 · **Forks**: 126 · **Open issues**: 62 · **Contributors**: 21
+- **Stars**: 5,304 · **Forks**: 125 · **Open issues**: 62 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 197 · **Open PRs**: 1 · **Closed issues**: 53 · **Open issues**: 9 · **Commits**: 635
+- **Releases**: 18 · **Merged PRs**: 197 · **Open PRs**: 2 · **Closed issues**: 53 · **Open issues**: 9 · **Commits**: 635
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 11 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 2 | 21 | 0 | 1 | 2 | 0 |
-| 90d | 2026-09-07 | 3 | 27 | 0 | 2 | 2 | 0 |
-| last180d | 2026-06-09 | 5 | 48 | 0 | 5 | 2 | 0 |
-| 360d | 2025-12-11 | 8 | 126 | 0 | 12 | 5 | 0 |
-| last720d | 2024-12-16 | 18 | 197 | 1 | 53 | 9 | 635 |
+| 30d | 2026-11-08 | 0 | 11 | 1 | 0 | 1 | 9 |
+| last60d | 2026-10-09 | 2 | 20 | 1 | 1 | 2 | 24 |
+| 90d | 2026-09-09 | 3 | 26 | 1 | 2 | 2 | 40 |
+| last180d | 2026-06-11 | 5 | 48 | 1 | 5 | 2 | 70 |
+| 360d | 2025-12-13 | 8 | 125 | 1 | 12 | 5 | 216 |
+| last720d | 2024-12-18 | 18 | 197 | 2 | 53 | 9 | 635 |
 
 ## Release assets
 
@@ -64,16 +64,6 @@ Total: **14,403** lines of code across **83** files in the top 5 languages.
 | [gitlogue-v0.12.2-x86_64-pc-windows-msvc.zip](https://github.com/unhappychoice/gitlogue/releases/download/v0.12.2/gitlogue-v0.12.2-x86_64-pc-windows-msvc.zip) | 5.8 MiB | `native/win/x64` |
 | [gitlogue-v0.12.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/unhappychoice/gitlogue/releases/download/v0.12.2/gitlogue-v0.12.2-x86_64-unknown-linux-gnu.tar.gz) | 5.9 MiB | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **18** distros on [repology.org](https://repology.org/project/gitlogue). **8** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.9.0` | ⚠️ outdated |
-| Homebrew | `0.12.2` | ✅ latest |
-| Nix unstable | `0.12.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for gitlogue lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gitlogue` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +73,4 @@ Install metadata for gitlogue lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:47:04Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:35:18Z._
