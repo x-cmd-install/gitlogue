@@ -32,27 +32,27 @@ Total: **14,403** lines of code across **83** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.12.2` (2026-10-31)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-15
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 5,306 · **Forks**: 125 · **Open issues**: 62 · **Contributors**: 21
+- **Stars**: 5,307 · **Forks**: 125 · **Open issues**: 62 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 199 · **Open PRs**: 4 · **Closed issues**: 54 · **Open issues**: 8 · **Commits**: 639
+- **Releases**: 18 · **Merged PRs**: 202 · **Open PRs**: 1 · **Closed issues**: 54 · **Open issues**: 8 · **Commits**: 645
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 11 | 3 | 0 | 1 | 9 |
-| last60d | 2026-10-15 | 2 | 19 | 3 | 0 | 2 | 24 |
-| 90d | 2026-09-15 | 3 | 26 | 3 | 1 | 2 | 40 |
-| last180d | 2026-06-17 | 5 | 50 | 3 | 4 | 2 | 71 |
-| 360d | 2025-12-19 | 8 | 124 | 3 | 13 | 4 | 216 |
-| last720d | 2024-12-24 | 18 | 199 | 4 | 54 | 8 | 639 |
+| 30d | 2026-11-15 | 0 | 14 | 0 | 0 | 1 | 12 |
+| last60d | 2026-10-16 | 2 | 22 | 0 | 0 | 2 | 27 |
+| 90d | 2026-09-16 | 3 | 29 | 0 | 1 | 2 | 43 |
+| last180d | 2026-06-18 | 5 | 53 | 0 | 4 | 2 | 74 |
+| 360d | 2025-12-20 | 8 | 127 | 0 | 13 | 4 | 219 |
+| last720d | 2024-12-25 | 18 | 202 | 1 | 54 | 8 | 645 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for gitlogue lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:30:44Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:28:27Z._
