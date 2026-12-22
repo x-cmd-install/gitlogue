@@ -14,12 +14,12 @@ x install gitlogue
 
 ## Code insight
 
-Total: **14,403** lines of code across **83** files in the top 5 languages.
+Total: **14,396** lines of code across **83** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 11,585 | 242 | 1,603 | 71 |
-| Scheme | 1,039 | 71 | 250 | 7 |
+| Rust | 11,577 | 242 | 1,633 | 71 |
+| Scheme | 1,040 | 71 | 250 | 7 |
 | Json | 917 | 0 | 0 | 2 |
 | JavaScript | 425 | 18 | 12 | 1 |
 | Sh | 210 | 22 | 48 | 2 |
@@ -32,27 +32,27 @@ Total: **14,403** lines of code across **83** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.12.2` (2026-10-31)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-22
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 5,312 · **Forks**: 126 · **Open issues**: 62 · **Contributors**: 21
+- **Stars**: 5,314 · **Forks**: 126 · **Open issues**: 62 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 203 · **Open PRs**: 2 · **Closed issues**: 54 · **Open issues**: 8 · **Commits**: 647
+- **Releases**: 18 · **Merged PRs**: 205 · **Open PRs**: 1 · **Closed issues**: 54 · **Open issues**: 8 · **Commits**: 651
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 13 | 1 | 0 | 1 | 8 |
-| last60d | 2026-10-22 | 1 | 22 | 1 | 0 | 2 | 27 |
-| 90d | 2026-09-22 | 3 | 30 | 1 | 1 | 2 | 43 |
-| last180d | 2026-06-24 | 5 | 53 | 1 | 4 | 2 | 74 |
-| 360d | 2025-12-26 | 8 | 128 | 1 | 13 | 4 | 219 |
-| last720d | 2024-12-31 | 18 | 203 | 2 | 54 | 8 | 647 |
+| 30d | 2026-11-22 | 0 | 15 | 0 | 0 | 1 | 10 |
+| last60d | 2026-10-23 | 1 | 24 | 0 | 0 | 2 | 29 |
+| 90d | 2026-09-23 | 3 | 32 | 0 | 1 | 2 | 45 |
+| last180d | 2026-06-25 | 5 | 55 | 0 | 4 | 2 | 76 |
+| 360d | 2025-12-27 | 8 | 130 | 0 | 13 | 4 | 221 |
+| last720d | 2025-01-01 | 18 | 205 | 1 | 54 | 8 | 651 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for gitlogue lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:33:54Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:50:50Z._
