@@ -37,7 +37,7 @@ x install gitlogue
 
 ## 流行度
 
-- **Star**: 5,314 · **Fork**: 126 · **开放 issue**: 62 · **贡献者**: 21
+- **Star**: 5,315 · **Fork**: 126 · **开放 issue**: 62 · **贡献者**: 21
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install gitlogue
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 15 | 0 | 0 | 1 | 10 |
-| last60d | 2026-10-23 | 1 | 24 | 0 | 0 | 2 | 29 |
-| 90d | 2026-09-23 | 3 | 32 | 0 | 1 | 2 | 45 |
-| last180d | 2026-06-25 | 5 | 55 | 0 | 4 | 2 | 76 |
-| 360d | 2025-12-27 | 8 | 130 | 0 | 13 | 4 | 221 |
-| last720d | 2025-01-01 | 18 | 205 | 1 | 54 | 8 | 651 |
+| 30d | 2026-11-23 | 0 | 11 | 0 | 0 | 1 | 10 |
+| last60d | 2026-10-24 | 1 | 24 | 0 | 0 | 2 | 29 |
+| 90d | 2026-09-24 | 3 | 31 | 0 | 1 | 2 | 45 |
+| last180d | 2026-06-26 | 5 | 54 | 0 | 4 | 2 | 76 |
+| 360d | 2025-12-28 | 8 | 130 | 0 | 13 | 4 | 221 |
+| last720d | 2025-01-02 | 18 | 205 | 1 | 54 | 8 | 651 |
 
 ## Release 资产
 
@@ -64,6 +64,16 @@ x install gitlogue
 | [gitlogue-v0.12.2-x86_64-pc-windows-msvc.zip](https://github.com/unhappychoice/gitlogue/releases/download/v0.12.2/gitlogue-v0.12.2-x86_64-pc-windows-msvc.zip) | 5.8 MiB | `native/win/x64` |
 | [gitlogue-v0.12.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/unhappychoice/gitlogue/releases/download/v0.12.2/gitlogue-v0.12.2-x86_64-unknown-linux-gnu.tar.gz) | 5.9 MiB | `native/linux/x64/glibc` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/gitlogue) 上共有 **18** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.9.0` | ⚠️ outdated |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `0.12.2` | ✅ latest |
+
 ## 改进这些数据
 
 gitlogue 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `gitlogue` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -73,4 +83,4 @@ gitlogue 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:50:51Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:52:04Z._
