@@ -1,50 +1,3 @@
-- repo: homebrew
-  srcname: gitlogue
-  visiblename: gitlogue
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Cinematic Git commit replay tool
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: gitlogue
-  binname: gitlogue
-  visiblename: gitlogue
-  version: 0.9.0
-  origversion: 0.9.0-3
-  status: outdated
-  summary: A cinematic Git commit replay tool for the terminal
-  licenses:
-    - ISC
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: gitlogue
-  binname: gitlogue
-  visiblename: gitlogue
-  version: 0.9.0
-  origversion: 0.9.0-3
-  status: outdated
-  summary: A cinematic Git commit replay tool for the terminal
-  licenses:
-    - ISC
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: gitlogue
-  binname: gitlogue
-  visiblename: gitlogue
-  version: 0.9.0
-  origversion: 0.9.0-3
-  status: outdated
-  summary: A cinematic Git commit replay tool for the terminal
-  licenses:
-    - ISC
-- repo: homebrew
-  srcname: gitlogue
-  visiblename: gitlogue
-  version: 0.12.2
-  origversion: null
-  status: newest
-  summary: Cinematic Git commit replay tool
 - repo: altsisyphus
   srcname: gitlogue
   binnames:
@@ -104,6 +57,53 @@
   origversion: null
   status: outdated
   summary: Git history screensaver
+- repo: homebrew
+  srcname: gitlogue
+  visiblename: gitlogue
+  version: 0.12.2
+  origversion: null
+  status: newest
+  summary: Cinematic Git commit replay tool
+- repo: homebrew
+  srcname: gitlogue
+  visiblename: gitlogue
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Cinematic Git commit replay tool
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: gitlogue
+  binname: gitlogue
+  visiblename: gitlogue
+  version: 0.9.0
+  origversion: 0.9.0-3
+  status: outdated
+  summary: A cinematic Git commit replay tool for the terminal
+  licenses:
+    - ISC
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: gitlogue
+  binname: gitlogue
+  visiblename: gitlogue
+  version: 0.9.0
+  origversion: 0.9.0-3
+  status: outdated
+  summary: A cinematic Git commit replay tool for the terminal
+  licenses:
+    - ISC
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: gitlogue
+  binname: gitlogue
+  visiblename: gitlogue
+  version: 0.9.0
+  origversion: 0.9.0-3
+  status: outdated
+  summary: A cinematic Git commit replay tool for the terminal
+  licenses:
+    - ISC
 - repo: nix_stable_25_11
   srcname: gitlogue
   visiblename: gitlogue
@@ -197,3 +197,15 @@
     - ISC
   categories:
     - extra/tool
+- repo: vaur
+  srcname: gitlogue-bin
+  binname: gitlogue-bin
+  visiblename: gitlogue-bin
+  version: 0.12.2
+  origversion: 0.12.2-1
+  status: newest
+  summary: A cinematic Git commit replay tool for the terminal
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - ISC
