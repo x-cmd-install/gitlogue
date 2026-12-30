@@ -37,7 +37,7 @@ Total: **14,396** lines of code across **83** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,326 · **Forks**: 127 · **Open issues**: 62 · **Contributors**: 21
+- **Stars**: 5,327 · **Forks**: 128 · **Open issues**: 62 · **Contributors**: 21
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **14,396** lines of code across **83** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 12 | 0 | 0 | 1 | 11 |
-| last60d | 2026-10-30 | 1 | 25 | 0 | 0 | 2 | 23 |
-| 90d | 2026-09-30 | 3 | 34 | 0 | 1 | 2 | 41 |
-| last180d | 2026-07-02 | 5 | 57 | 0 | 4 | 2 | 78 |
-| 360d | 2026-01-03 | 8 | 131 | 0 | 12 | 4 | 222 |
-| last720d | 2025-01-08 | 18 | 208 | 1 | 54 | 8 | 660 |
+| 30d | 2026-11-30 | 0 | 11 | 0 | 0 | 1 | 11 |
+| last60d | 2026-10-31 | 1 | 25 | 0 | 0 | 2 | 23 |
+| 90d | 2026-10-01 | 3 | 33 | 0 | 1 | 2 | 41 |
+| last180d | 2026-07-03 | 5 | 56 | 0 | 4 | 2 | 78 |
+| 360d | 2026-01-04 | 8 | 131 | 0 | 12 | 4 | 222 |
+| last720d | 2025-01-09 | 18 | 208 | 1 | 54 | 8 | 660 |
 
 ## Release assets
 
@@ -64,16 +64,6 @@ Total: **14,396** lines of code across **83** files in the top 5 languages.
 | [gitlogue-v0.12.2-x86_64-pc-windows-msvc.zip](https://github.com/unhappychoice/gitlogue/releases/download/v0.12.2/gitlogue-v0.12.2-x86_64-pc-windows-msvc.zip) | 5.8 MiB | `native/win/x64` |
 | [gitlogue-v0.12.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/unhappychoice/gitlogue/releases/download/v0.12.2/gitlogue-v0.12.2-x86_64-unknown-linux-gnu.tar.gz) | 5.9 MiB | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **19** distros on [repology.org](https://repology.org/project/gitlogue). **9** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.9.0` | ⚠️ outdated |
-| Homebrew | `0.12.2` | ✅ latest |
-| Nix unstable | `0.12.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for gitlogue lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gitlogue` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +73,4 @@ Install metadata for gitlogue lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:53:38Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:22:37Z._
